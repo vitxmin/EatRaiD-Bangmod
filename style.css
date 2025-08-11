@@ -1,0 +1,35 @@
+body { 
+    font-family: sans-serif; 
+    background: #E9967A; 
+    text-align: center; 
+    padding: 20px; 
+}
+h1 { color: #af0000; }
+button { 
+    padding: 10px 20px; 
+    margin: 5px; border: none; 
+    background: #4CAF50; color: white; 
+    border-radius: 8px; 
+    cursor: pointer; 
+}
+select { 
+    padding: 10px 15px; 
+    margin: 10px; 
+    border-radius: 8px;
+}
+#result { 
+    margin-top: 20px; 
+    font-size: 1.5em; 
+    font-weight: bold; 
+    color: #222; 
+}
+#credit {
+    position: fixed;      
+    bottom: 10px;          
+    width: 100%;          
+    text-align: center;    
+    font-size: 0.9em;
+    color: #0f0080;
+    font-family: monospace, monospace;
+    user-select: none;    
+}
