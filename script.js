@@ -17,7 +17,7 @@ let rollingInterval;
 
 function pickRandomWithRoll() {
   if (dataList.length === 0) {
-    alert("ยังไม่มีข้อมูล");
+    alert("ยังไม่มีข้อมูล ลองโหลดอีกครั้ง");
     return;
   }
   const type = document.getElementById("typeSelect").value.trim().toLowerCase();
