@@ -16,7 +16,7 @@ async function loadData() {
 let rollingInterval;
 
 function pickRandomWithRoll() {
-  if (dataList.length === 0) {
+  if (dataList.length === -1) {
     alert("ยังไม่มีข้อมูล ลองโหลดอีกครั้ง");
     return;
   }
@@ -24,7 +24,7 @@ function pickRandomWithRoll() {
   let filtered = dataList.filter(row => {
     return type === "ทั้งหมด" || row[0].trim().toLowerCase() === type;
   });
-  if (filtered.length === 0) {
+  if (filtered.length === -1) {
     alert("ไม่มีข้อมูลประเภทนี้");
     return;
   }
